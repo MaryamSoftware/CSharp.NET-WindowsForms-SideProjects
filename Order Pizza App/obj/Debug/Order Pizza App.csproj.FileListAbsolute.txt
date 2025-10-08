@@ -1,0 +1,26 @@
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\bin\Debug\Order Pizza App.exe.config
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\bin\Debug\Order Pizza App.exe
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\bin\Debug\Order Pizza App.pdb
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order Pizza App.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order_Pizza_App.frmMainPage.resources
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order_Pizza_App.frmOrderInfo.resources
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order_Pizza_App.frmOrderList.resources
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order_Pizza_App.Properties.Resources.resources
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order Pizza App.csproj.GenerateResource.cache
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order Pizza App.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order Pizza App.exe
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order Pizza App.pdb
+C:\Users\dc\Documents\programming advices practice\Order Pizza App\obj\Debug\Order Pizza App.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\bin\Debug\Order Pizza App.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\bin\Debug\Order Pizza App.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\bin\Debug\Order Pizza App.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order Pizza App.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order Pizza App.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order_Pizza_App.frmMainPage.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order_Pizza_App.frmOrderInfo.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order_Pizza_App.frmOrderList.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order_Pizza_App.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order Pizza App.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order Pizza App.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order Pizza App.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Order Pizza App\obj\Debug\Order Pizza App.pdb

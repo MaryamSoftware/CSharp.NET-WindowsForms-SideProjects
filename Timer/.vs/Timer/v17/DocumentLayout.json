@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\timer\\timer\\frmtimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|solutionrelative:timer\\frmtimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\timer\\frmtimer.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|solutionrelative:timer\\frmtimer.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\timer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|solutionrelative:timer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\timer\\frmtimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4022E636-FE01-4950-89F5-59858F293A03}|Timer\\Timer.csproj|solutionrelative:timer\\frmtimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 992,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmTimer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\frmTimer.cs",
+              "RelativeDocumentMoniker": "Timer\\frmTimer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\frmTimer.cs [Design]",
+              "RelativeToolTip": "Timer\\frmTimer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:41:50.818Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\Program.cs",
+              "RelativeDocumentMoniker": "Timer\\Program.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\Program.cs",
+              "RelativeToolTip": "Timer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:38:04.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmTimer.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\frmTimer.Designer.cs",
+              "RelativeDocumentMoniker": "Timer\\frmTimer.Designer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\frmTimer.Designer.cs",
+              "RelativeToolTip": "Timer\\frmTimer.Designer.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAQwDQBAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:33:58.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmTimer.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\frmTimer.cs",
+              "RelativeDocumentMoniker": "Timer\\frmTimer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Timer\\Timer\\frmTimer.cs",
+              "RelativeToolTip": "Timer\\frmTimer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:33:40.571Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 715,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

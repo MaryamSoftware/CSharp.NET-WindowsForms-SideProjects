@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\planner\\frmmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|solutionrelative:frmmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|solutionrelative:frmmainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmmainpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|solutionrelative:frmmainpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93803AFA-9F6E-4385-8E01-8331DD88A034}|Planner.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 338,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMainPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmMainPage.Designer.cs",
+              "RelativeDocumentMoniker": "frmMainPage.Designer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmMainPage.Designer.cs",
+              "RelativeToolTip": "frmMainPage.Designer.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAcwHcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:13:52.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMainPage.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmMainPage.cs",
+              "RelativeDocumentMoniker": "frmMainPage.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmMainPage.cs",
+              "RelativeToolTip": "frmMainPage.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAawBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:10:20.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:04:28.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmMainPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmMainPage.cs",
+              "RelativeDocumentMoniker": "frmMainPage.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Planner\\frmMainPage.cs [Design]",
+              "RelativeToolTip": "frmMainPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T12:03:56.253Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 715,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 715,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

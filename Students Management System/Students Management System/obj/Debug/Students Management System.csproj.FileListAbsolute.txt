@@ -1,0 +1,10 @@
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\bin\Debug\Students Management System.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\bin\Debug\Students Management System.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\bin\Debug\Students Management System.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students Management System.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students_Management_System.Form1.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students_Management_System.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students Management System.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students Management System.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students Management System.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Students Management System\Students Management System\obj\Debug\Students Management System.pdb

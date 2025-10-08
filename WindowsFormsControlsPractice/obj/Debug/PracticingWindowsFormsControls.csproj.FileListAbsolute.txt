@@ -1,0 +1,87 @@
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\PracticingWindowsFormsControls.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmCheckedListBox.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmDateTimePicker.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.MainForm.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmCheckRadioGroup.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmComboBox.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmComboBoxExercise.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmDrawing.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmLinkLabel.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmMaskedTextBox.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmMessageBox.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmPicture.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmPictureExercise.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\PracticingWindowsFormsControls.csproj.GenerateResource.cache
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\PracticingWindowsFormsControls.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmMonthCalendar.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmTimer.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmNotifyIcon.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmTreeView_ImageList.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmListView.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmProgressBar.resources
+C:\Users\dc\Documents\programming advices practice\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmTrackBar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\PracticingWindowsFormsControls.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmCheckedListBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmDateTimePicker.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmListView.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmMonthCalendar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmNotifyIcon.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmProgressBar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmTimer.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmTrackBar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmTreeView_ImageList.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.MainForm.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmCheckRadioGroup.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmComboBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmComboBoxExercise.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmDrawing.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmLinkLabel.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmMaskedTextBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmMessageBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmPicture.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.frmPictureExercise.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\PracticingWindowsFormsControls.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\PracticingWindowsFormsControls.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\PracticingWindowsFormsControls.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmCheckedListBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmDateTimePicker.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmListView.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmMonthCalendar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmNotifyIcon.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmProgressBar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmTimer.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmTrackBar.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmTreeView_ImageList.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.MainForm.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmCheckRadioGroup.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmComboBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmComboBoxExercise.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmDrawing.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmLinkLabel.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmMaskedTextBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmMessageBox.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmPicture.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.frmPictureExercise.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\PracticingWindowsFormsControls.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\PracticingWindowsFormsControls.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\bin\Debug\WindowsFormsApp1.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\WindowsFormsControlsPractice\bin\Debug\WindowsFormsApp1.pdb

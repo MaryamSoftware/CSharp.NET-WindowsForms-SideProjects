@@ -1,0 +1,24 @@
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.exe.config
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.exe
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.pdb
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.frmGame.resources
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.frmMain.resources
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.Properties.Resources.resources
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.GenerateResource.cache
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.exe
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.pdb
+C:\Users\dc\Documents\programming advices practice\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\bin\Debug\Tic-Tac-Toe Game.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.frmGame.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.frmMain.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic_Tac_Toe_Game.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Tic-Tac-Toe Game\obj\Debug\Tic-Tac-Toe Game.pdb

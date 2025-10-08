@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE4CFFC-79A2-4FA7-9814-37F873B85C59}|Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\rock-paper-scissorgame_winform_c#.net\\rock-paper-scissorgame_winform_c#.net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE4CFFC-79A2-4FA7-9814-37F873B85C59}|Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net.csproj|solutionrelative:rock-paper-scissorgame_winform_c#.net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE4CFFC-79A2-4FA7-9814-37F873B85C59}|Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\rock-paper-scissorgame_winform_c#.net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0CE4CFFC-79A2-4FA7-9814-37F873B85C59}|Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net.csproj|solutionrelative:rock-paper-scissorgame_winform_c#.net\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CE4CFFC-79A2-4FA7-9814-37F873B85C59}|Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\rock-paper-scissorgame_winform_c#.net\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CE4CFFC-79A2-4FA7-9814-37F873B85C59}|Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net.csproj|solutionrelative:rock-paper-scissorgame_winform_c#.net\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 992,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
+              "RelativeDocumentMoniker": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
+              "RelativeToolTip": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAArwDEBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T13:25:45.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
+              "RelativeDocumentMoniker": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\programming advices practice\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T12:29:37.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.Designer.cs",
+              "RelativeToolTip": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.Designer.cs",
+              "ViewState": "AgIAAOAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:33:05.229Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 715,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

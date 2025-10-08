@@ -1,0 +1,11 @@
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\bin\Debug\PracticeWindowsFormsApps.exe.config
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\bin\Debug\PracticeWindowsFormsApps.exe
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\bin\Debug\PracticeWindowsFormsApps.pdb
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.Form1.resources
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.Properties.Resources.resources
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.csproj.GenerateResource.cache
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.exe
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.pdb
+C:\Users\dc\Documents\programming advices practice\PracticeWindowsFormsApps\PracticeWindowsFormsApps\obj\Debug\PracticeWindowsFormsApps.exe.config

@@ -1,0 +1,22 @@
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\bin\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe.config
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\bin\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\bin\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.pdb
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock_Paper_ScissorGame_WinForm_C_.net.Form1.resources
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock_Paper_ScissorGame_WinForm_C_.net.Properties.Resources.resources
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.csproj.GenerateResource.cache
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.pdb
+C:\Users\dc\Documents\programming advices practice\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\bin\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\bin\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\bin\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock_Paper_ScissorGame_WinForm_C_.net.Form1.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock_Paper_ScissorGame_WinForm_C_.net.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Rock-Paper-ScissorGame_WinForm_C#.net\Rock-Paper-ScissorGame_WinForm_C#.net\obj\Debug\Rock-Paper-ScissorGame_WinForm_C#.net.pdb

@@ -1,0 +1,29 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Planner
+{
+    public partial class frmMainPage : Form
+    {
+        public frmMainPage()
+        {
+            InitializeComponent();
+
+            gbMonthPlanner.Text = today.ToString("MMMM, yyyy");
+        }
+
+        DateTime today = DateTime.Now;
+
+        private void gbMonthPlanner_Enter(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

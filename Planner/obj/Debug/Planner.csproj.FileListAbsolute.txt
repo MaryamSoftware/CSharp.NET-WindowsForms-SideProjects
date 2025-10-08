@@ -1,0 +1,22 @@
+C:\Users\dc\Documents\programming advices practice\Planner\bin\Debug\Planner.exe.config
+C:\Users\dc\Documents\programming advices practice\Planner\bin\Debug\Planner.exe
+C:\Users\dc\Documents\programming advices practice\Planner\bin\Debug\Planner.pdb
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.frmMainPage.resources
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.Properties.Resources.resources
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.csproj.GenerateResource.cache
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.exe
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.pdb
+C:\Users\dc\Documents\programming advices practice\Planner\obj\Debug\Planner.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\bin\Debug\Planner.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\bin\Debug\Planner.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\bin\Debug\Planner.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.frmMainPage.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Planner\obj\Debug\Planner.pdb

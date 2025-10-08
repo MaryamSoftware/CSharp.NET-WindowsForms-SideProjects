@@ -1,0 +1,9 @@
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\bin\Debug\Simple Employees Managment System.exe.config
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\bin\Debug\Simple Employees Managment System.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\bin\Debug\Simple Employees Managment System.pdb
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\obj\Debug\Simple Employees Managment System.csproj.AssemblyReference.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\obj\Debug\Simple_Employees_Managment_System.Properties.Resources.resources
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\obj\Debug\Simple Employees Managment System.csproj.GenerateResource.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\obj\Debug\Simple Employees Managment System.csproj.CoreCompileInputs.cache
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\obj\Debug\Simple Employees Managment System.exe
+C:\Users\dc\Documents\CSharp.NET-WindowsForms-SideProjects\Simple Employees Managment System\Simple Employees Managment System\obj\Debug\Simple Employees Managment System.pdb
