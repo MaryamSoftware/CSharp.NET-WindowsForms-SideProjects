@@ -60,6 +60,7 @@
             this.button17 = new System.Windows.Forms.Button();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.button24 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.tabPage2 = new System.Windows.Forms.TabPage();
             this.panel1 = new System.Windows.Forms.Panel();
@@ -70,19 +71,30 @@
             this.button19 = new System.Windows.Forms.Button();
             this.tabPage3 = new System.Windows.Forms.TabPage();
             this.panel3 = new System.Windows.Forms.Panel();
+            this.btnFolderBrowerDialog = new System.Windows.Forms.Button();
+            this.btnOpenFileDialog_MultiSelect = new System.Windows.Forms.Button();
+            this.btnOpenFileDialog = new System.Windows.Forms.Button();
+            this.button23 = new System.Windows.Forms.Button();
+            this.label5 = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
             this.btnBackColor = new System.Windows.Forms.Button();
             this.btnFont = new System.Windows.Forms.Button();
             this.btnFormColor = new System.Windows.Forms.Button();
             this.btnForeColor = new System.Windows.Forms.Button();
             this.lblFontColorDialog = new System.Windows.Forms.Label();
+            this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.tabPage5 = new System.Windows.Forms.TabPage();
             this.colorDialog1 = new System.Windows.Forms.ColorDialog();
             this.fontDialog1 = new System.Windows.Forms.FontDialog();
+            this.saveFileDialog1 = new System.Windows.Forms.SaveFileDialog();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.folderBrowserDialog1 = new System.Windows.Forms.FolderBrowserDialog();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.tabPage2.SuspendLayout();
             this.panel1.SuspendLayout();
             this.tabPage3.SuspendLayout();
+            this.panel3.SuspendLayout();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -399,6 +411,8 @@
             this.tabControl1.Controls.Add(this.tabPage1);
             this.tabControl1.Controls.Add(this.tabPage2);
             this.tabControl1.Controls.Add(this.tabPage3);
+            this.tabControl1.Controls.Add(this.tabPage4);
+            this.tabControl1.Controls.Add(this.tabPage5);
             this.tabControl1.Location = new System.Drawing.Point(2, 3);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
@@ -408,6 +422,7 @@
             // tabPage1
             // 
             this.tabPage1.AllowDrop = true;
+            this.tabPage1.Controls.Add(this.button24);
             this.tabPage1.Controls.Add(this.label1);
             this.tabPage1.Controls.Add(this.button10);
             this.tabPage1.Controls.Add(this.label3);
@@ -444,9 +459,20 @@
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
             this.tabPage1.Size = new System.Drawing.Size(973, 473);
             this.tabPage1.TabIndex = 0;
-            this.tabPage1.Text = "tabPage1";
+            this.tabPage1.Text = " ";
             this.tabPage1.UseVisualStyleBackColor = true;
             this.tabPage1.Click += new System.EventHandler(this.tabPage1_Click);
+            // 
+            // button24
+            // 
+            this.button24.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button24.Location = new System.Drawing.Point(788, 286);
+            this.button24.Name = "button24";
+            this.button24.Size = new System.Drawing.Size(153, 60);
+            this.button24.TabIndex = 42;
+            this.button24.Text = "Mdi container";
+            this.button24.UseVisualStyleBackColor = true;
+            this.button24.Click += new System.EventHandler(this.button24_Click);
             // 
             // label1
             // 
@@ -543,10 +569,65 @@
             // 
             // panel3
             // 
+            this.panel3.Controls.Add(this.btnFolderBrowerDialog);
+            this.panel3.Controls.Add(this.btnOpenFileDialog_MultiSelect);
+            this.panel3.Controls.Add(this.btnOpenFileDialog);
+            this.panel3.Controls.Add(this.button23);
+            this.panel3.Controls.Add(this.label5);
             this.panel3.Location = new System.Drawing.Point(463, 6);
             this.panel3.Name = "panel3";
             this.panel3.Size = new System.Drawing.Size(503, 461);
             this.panel3.TabIndex = 3;
+            // 
+            // btnFolderBrowerDialog
+            // 
+            this.btnFolderBrowerDialog.Location = new System.Drawing.Point(266, 322);
+            this.btnFolderBrowerDialog.Name = "btnFolderBrowerDialog";
+            this.btnFolderBrowerDialog.Size = new System.Drawing.Size(98, 35);
+            this.btnFolderBrowerDialog.TabIndex = 7;
+            this.btnFolderBrowerDialog.Text = "folder browser dialog";
+            this.btnFolderBrowerDialog.UseVisualStyleBackColor = true;
+            this.btnFolderBrowerDialog.Click += new System.EventHandler(this.btnFolderBrowerDialog_Click);
+            // 
+            // btnOpenFileDialog_MultiSelect
+            // 
+            this.btnOpenFileDialog_MultiSelect.Location = new System.Drawing.Point(81, 322);
+            this.btnOpenFileDialog_MultiSelect.Name = "btnOpenFileDialog_MultiSelect";
+            this.btnOpenFileDialog_MultiSelect.Size = new System.Drawing.Size(164, 35);
+            this.btnOpenFileDialog_MultiSelect.TabIndex = 6;
+            this.btnOpenFileDialog_MultiSelect.Text = "open file dialog multi select";
+            this.btnOpenFileDialog_MultiSelect.UseVisualStyleBackColor = true;
+            this.btnOpenFileDialog_MultiSelect.Click += new System.EventHandler(this.btnOpenFileDialog_MultiSelect_Click);
+            // 
+            // btnOpenFileDialog
+            // 
+            this.btnOpenFileDialog.Location = new System.Drawing.Point(217, 239);
+            this.btnOpenFileDialog.Name = "btnOpenFileDialog";
+            this.btnOpenFileDialog.Size = new System.Drawing.Size(98, 35);
+            this.btnOpenFileDialog.TabIndex = 5;
+            this.btnOpenFileDialog.Text = "Open file dialog";
+            this.btnOpenFileDialog.UseVisualStyleBackColor = true;
+            this.btnOpenFileDialog.Click += new System.EventHandler(this.btnOpenFileDialog_Click);
+            // 
+            // button23
+            // 
+            this.button23.Location = new System.Drawing.Point(81, 239);
+            this.button23.Name = "button23";
+            this.button23.Size = new System.Drawing.Size(98, 35);
+            this.button23.TabIndex = 4;
+            this.button23.Text = "Save Dialog";
+            this.button23.UseVisualStyleBackColor = true;
+            this.button23.Click += new System.EventHandler(this.button23_Click);
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Location = new System.Drawing.Point(178, 109);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(223, 25);
+            this.label5.TabIndex = 3;
+            this.label5.Text = "Files/Folders Dialog";
             // 
             // panel2
             // 
@@ -609,9 +690,33 @@
             this.lblFontColorDialog.TabIndex = 0;
             this.lblFontColorDialog.Text = "Font and Color Dialog";
             // 
+            // tabPage4
+            // 
+            this.tabPage4.Location = new System.Drawing.Point(4, 22);
+            this.tabPage4.Name = "tabPage4";
+            this.tabPage4.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage4.Size = new System.Drawing.Size(973, 473);
+            this.tabPage4.TabIndex = 3;
+            this.tabPage4.Text = "tabPage4";
+            this.tabPage4.UseVisualStyleBackColor = true;
+            // 
+            // tabPage5
+            // 
+            this.tabPage5.Location = new System.Drawing.Point(4, 22);
+            this.tabPage5.Name = "tabPage5";
+            this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage5.Size = new System.Drawing.Size(973, 473);
+            this.tabPage5.TabIndex = 4;
+            this.tabPage5.Text = "tabPage5";
+            this.tabPage5.UseVisualStyleBackColor = true;
+            // 
             // fontDialog1
             // 
             this.fontDialog1.Apply += new System.EventHandler(this.fontDialog1_Apply);
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
             // 
             // MainForm
             // 
@@ -628,6 +733,8 @@
             this.tabPage2.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.tabPage3.ResumeLayout(false);
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
             this.ResumeLayout(false);
@@ -686,5 +793,16 @@
         private System.Windows.Forms.Button btnBackColor;
         private System.Windows.Forms.Button btnFont;
         private System.Windows.Forms.Button btnFormColor;
+        private System.Windows.Forms.Button button23;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.SaveFileDialog saveFileDialog1;
+        private System.Windows.Forms.Button btnOpenFileDialog_MultiSelect;
+        private System.Windows.Forms.Button btnOpenFileDialog;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.Button btnFolderBrowerDialog;
+        private System.Windows.Forms.FolderBrowserDialog folderBrowserDialog1;
+        private System.Windows.Forms.TabPage tabPage4;
+        private System.Windows.Forms.TabPage tabPage5;
+        private System.Windows.Forms.Button button24;
     }
 }

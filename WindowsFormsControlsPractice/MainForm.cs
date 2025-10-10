@@ -99,6 +99,7 @@ namespace WindowsFormsApp1
         private void button10_Click(object sender, EventArgs e)
         {
             Form form = new frmDateTimePicker();
+            form.MdiParent = this;
             form.Show();
         }
 
@@ -123,6 +124,7 @@ namespace WindowsFormsApp1
         private void button14_Click(object sender, EventArgs e)
         {
             Form form = new frmTreeView_ImageList();
+            form.MdiParent = this;
             form.Show();
         }
 
@@ -144,9 +146,11 @@ namespace WindowsFormsApp1
             form.Show();
         }
 
+        // tabs
+
         private void btnForeColor_Click(object sender, EventArgs e)
         {
-            if(colorDialog1.ShowDialog() == DialogResult.OK)
+            if (colorDialog1.ShowDialog() == DialogResult.OK)
             {
                 lblFontColorDialog.ForeColor = colorDialog1.Color;
                 //tbFontColorDialog.ForeColor = colorDialog1.Color;
@@ -160,7 +164,7 @@ namespace WindowsFormsApp1
 
         private void btnBackColor_Click(object sender, EventArgs e)
         {
-            if(colorDialog1.ShowDialog() == DialogResult.OK)
+            if (colorDialog1.ShowDialog() == DialogResult.OK)
             {
                 lblFontColorDialog.BackColor = colorDialog1.Color;
             }
@@ -177,10 +181,10 @@ namespace WindowsFormsApp1
         private void btnFont_Click(object sender, EventArgs e)
         {
             fontDialog1.ShowApply = true;
-            fontDialog1.ShowColor = true;   
+            fontDialog1.ShowColor = true;
             fontDialog1.ShowEffects = true; // underline - strike out
 
-            
+
             fontDialog1.Font = lblFontColorDialog.Font;  // when the dialog shows the font already in use of the label will be marked in the dialog
 
             if (fontDialog1.ShowDialog() == DialogResult.OK)
@@ -194,6 +198,63 @@ namespace WindowsFormsApp1
         {
             lblFontColorDialog.Font = fontDialog1.Font;
             lblFontColorDialog.ForeColor = fontDialog1.Color;
+        }
+
+        private void button23_Click(object sender, EventArgs e)
+        {
+            // btn Save Dialog
+
+            saveFileDialog1.InitialDirectory = @"C:\";
+            saveFileDialog1.Title = "YOU Save here!!";
+            saveFileDialog1.Filter = "txt files (*.txt)|*.txt|All files (*.*)|*.*";
+            saveFileDialog1.DefaultExt = "txt";
+            saveFileDialog1.FilterIndex = 2; // index of default extension
+            // index start of 1
+
+            if (saveFileDialog1.ShowDialog() == DialogResult.OK)
+            {
+                MessageBox.Show(saveFileDialog1.FileName);  // FileName returns the file full path
+            }
+        }
+
+        private void btnOpenFileDialog_Click(object sender, EventArgs e)
+        {
+            openFileDialog1.Title = "Open just one file";
+            openFileDialog1.DefaultExt = "txt";
+            openFileDialog1.InitialDirectory = @"C:\";
+            openFileDialog1.Filter = "txt files (*.txt)|*.txt|All files (*.*)|*.*";
+            openFileDialog1.FilterIndex = 2;
+
+            if (openFileDialog1.ShowDialog() == DialogResult.OK)
+                MessageBox.Show(openFileDialog1.FileName);
+        }
+
+        private void btnOpenFileDialog_MultiSelect_Click(object sender, EventArgs e)
+        {
+            openFileDialog1.Multiselect = true;
+            openFileDialog1.Title = "Open multi files";
+
+            if (openFileDialog1.ShowDialog() == DialogResult.OK)
+                foreach (string file in openFileDialog1.FileNames)
+                    MessageBox.Show(file);
+        }
+
+
+        private void btnFolderBrowerDialog_Click(object sender, EventArgs e)
+        {
+            folderBrowserDialog1.ShowNewFolderButton = true; // the ability to make new folders
+
+            if (folderBrowserDialog1.ShowDialog() == DialogResult.OK)
+                MessageBox.Show(folderBrowserDialog1.SelectedPath);
+        }
+
+        private Form form = new Form2();
+        // to make one instance of the form declare it outside the button
+        // to prevent making a new tab each time the button clicked
+
+        private void button24_Click(object sender, EventArgs e)
+        {
+            form.Show();
         }
     }
 }

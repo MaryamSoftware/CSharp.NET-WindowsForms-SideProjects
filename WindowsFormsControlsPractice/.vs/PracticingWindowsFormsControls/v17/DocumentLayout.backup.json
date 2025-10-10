@@ -3,8 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:5:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:5:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:4:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -15,20 +43,12 @@
       "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|WindowsFormsApp1.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|c:\\users\\dc\\documents\\csharp.net-windowsforms-sideprojects\\windowsformscontrolspractice\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmlinklabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:frmlinklabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|WindowsFormsApp1.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmlinklabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|WindowsFormsApp1.csproj|solutionrelative:frmlinklabel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C397F0BB-86C9-42EF-8A4F-5D1D2AFAC38E}|PracticingWindowsFormsControls.csproj|C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmtimer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -214,7 +234,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 992,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -222,40 +242,91 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "frmLinkLabel.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmLinkLabel.cs",
-              "RelativeDocumentMoniker": "frmLinkLabel.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmLinkLabel.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmLinkLabel.cs [Design]",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAkwGkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T06:10:37.294Z",
+              "WhenOpened": "2025-08-09T06:24:44.348Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T20:30:43.973Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAGECAAAAAAAAAAAowGsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:25:43.465Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs*",
-              "RelativeToolTip": "MainForm.cs*",
-              "ViewState": "AgIAAIwAAAAAAAAAAAA2wJcAAAASAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAswP8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-08T05:58:11.226Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form3.Designer.cs",
+              "RelativeDocumentMoniker": "Form3.Designer.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form3.Designer.cs",
+              "RelativeToolTip": "Form3.Designer.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAxwKcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T17:46:56.689Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs*",
-              "RelativeToolTip": "MainForm.cs*",
-              "ViewState": "AgIAAIkAAAAAAAAAAADgv5cAAAASAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form3.cs [Design]",
+              "RelativeToolTip": "Form3.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-08T05:58:08.031Z",
+              "WhenOpened": "2025-10-10T14:59:15.626Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form3.cs",
+              "RelativeDocumentMoniker": "Form3.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form3.cs",
+              "RelativeToolTip": "Form3.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:55:30.707Z",
               "EditorCaption": ""
             },
             {
@@ -269,17 +340,50 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAgwD4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:44:00.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form2.cs [Design]",
+              "RelativeToolTip": "Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T19:35:29.702Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "frmLinkLabel.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmLinkLabel.cs",
               "RelativeDocumentMoniker": "frmLinkLabel.cs",
               "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmLinkLabel.cs [Design]",
               "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmLinkLabel.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-26T16:31:47.338Z"
+              "WhenOpened": "2025-08-21T06:10:37.294Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 55,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
@@ -287,60 +391,45 @@
               "RelativeToolTip": "MainForm.cs*",
               "ViewState": "AgIAAIoAAAAAAAAAAAAawJcAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-26T13:23:08.564Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-26T13:23:08.564Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
+              "Title": "frmLinkLabel.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmLinkLabel.cs",
+              "RelativeDocumentMoniker": "frmLinkLabel.cs",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmLinkLabel.cs [Design]",
+              "RelativeToolTip": "frmLinkLabel.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:31:47.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "MainForm.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
               "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
-              "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAkwGkAAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs*",
+              "RelativeToolTip": "MainForm.cs*",
+              "ViewState": "AgIAAIkAAAAAAAAAAADgv5cAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-09T06:24:44.348Z"
+              "WhenOpened": "2025-10-08T05:58:08.031Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainForm.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.Designer.cs",
-              "RelativeDocumentMoniker": "MainForm.Designer.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.Designer.cs",
-              "RelativeToolTip": "MainForm.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T10:25:43.465Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\MainForm.cs [Design]*",
-              "RelativeToolTip": "MainForm.cs [Design]*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-25T20:30:43.973Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 12,
               "Title": "frmTimer.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTimer.cs",
               "RelativeDocumentMoniker": "frmTimer.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmTimer.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmTimer.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTimer.cs [Design]",
+              "RelativeToolTip": "frmTimer.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-23T12:12:15.177Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "frmTimer.Designer.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTimer.Designer.cs",
               "RelativeDocumentMoniker": "frmTimer.Designer.cs",
@@ -352,18 +441,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "frmListView.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmListView.cs",
               "RelativeDocumentMoniker": "frmListView.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmListView.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmListView.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmListView.cs [Design]",
+              "RelativeToolTip": "frmListView.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-25T08:53:25.533Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "frmListView.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmListView.cs",
               "RelativeDocumentMoniker": "frmListView.cs",
@@ -375,18 +464,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "frmTrackBar.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTrackBar.cs",
               "RelativeDocumentMoniker": "frmTrackBar.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmTrackBar.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmTrackBar.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTrackBar.cs [Design]",
+              "RelativeToolTip": "frmTrackBar.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-25T15:00:41.47Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "frmTrackBar.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTrackBar.cs",
               "RelativeDocumentMoniker": "frmTrackBar.cs",
@@ -398,19 +487,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "frmComboBoxExercise.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmComboBoxExercise.cs",
               "RelativeDocumentMoniker": "frmComboBoxExercise.cs",
               "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmComboBoxExercise.cs",
               "RelativeToolTip": "frmComboBoxExercise.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAlwBcAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywB0AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-22T15:33:47.582Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 19,
               "Title": "frmProgressBar.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmProgressBar.cs",
               "RelativeDocumentMoniker": "frmProgressBar.cs",
@@ -422,18 +511,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 20,
               "Title": "frmProgressBar.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmProgressBar.cs",
               "RelativeDocumentMoniker": "frmProgressBar.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmProgressBar.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmProgressBar.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmProgressBar.cs [Design]",
+              "RelativeToolTip": "frmProgressBar.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-06T05:34:21.688Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 21,
               "Title": "frmTreeView_ImageList.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTreeView_ImageList.cs",
               "RelativeDocumentMoniker": "frmTreeView_ImageList.cs",
@@ -445,18 +534,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 22,
               "Title": "frmTreeView_ImageList.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTreeView_ImageList.cs",
               "RelativeDocumentMoniker": "frmTreeView_ImageList.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmTreeView_ImageList.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmTreeView_ImageList.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTreeView_ImageList.cs [Design]",
+              "RelativeToolTip": "frmTreeView_ImageList.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-25T07:44:35.143Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "frmNotifyIcon.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmNotifyIcon.cs",
               "RelativeDocumentMoniker": "frmNotifyIcon.cs",
@@ -468,18 +557,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 24,
               "Title": "frmNotifyIcon.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmNotifyIcon.cs",
               "RelativeDocumentMoniker": "frmNotifyIcon.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmNotifyIcon.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmNotifyIcon.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmNotifyIcon.cs [Design]",
+              "RelativeToolTip": "frmNotifyIcon.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-25T07:23:22.58Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 25,
               "Title": "frmTimer.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmTimer.cs",
               "RelativeDocumentMoniker": "frmTimer.cs",
@@ -491,7 +580,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 28,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -503,7 +592,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 27,
               "Title": "frmMonthCalendar.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmMonthCalendar.cs",
               "RelativeDocumentMoniker": "frmMonthCalendar.cs",
@@ -515,40 +604,40 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 29,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\Form1.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\Form1.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-23T09:13:45.004Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 26,
               "Title": "frmMonthCalendar.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmMonthCalendar.cs",
               "RelativeDocumentMoniker": "frmMonthCalendar.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmMonthCalendar.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmMonthCalendar.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmMonthCalendar.cs [Design]",
+              "RelativeToolTip": "frmMonthCalendar.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-23T09:13:17.663Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 31,
               "Title": "frmDateTimePicker.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDateTimePicker.cs",
               "RelativeDocumentMoniker": "frmDateTimePicker.cs",
-              "ToolTip": "C:\\Users\\dc\\Documents\\programming advices practice\\WindowsFormsApp1\\frmDateTimePicker.cs [Design]",
-              "RelativeToolTip": "..\\..\\programming advices practice\\WindowsFormsApp1\\frmDateTimePicker.cs [Design]",
+              "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDateTimePicker.cs [Design]",
+              "RelativeToolTip": "frmDateTimePicker.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-23T09:08:57.835Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 33,
               "Title": "frmDateTimePicker.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDateTimePicker.cs",
               "RelativeDocumentMoniker": "frmDateTimePicker.cs",
@@ -560,7 +649,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 32,
               "Title": "frmDateTimePicker.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDateTimePicker.cs",
               "RelativeDocumentMoniker": "frmDateTimePicker.cs",
@@ -571,7 +660,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 34,
               "Title": "frmCheckedListBox.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmCheckedListBox.cs",
               "RelativeDocumentMoniker": "frmCheckedListBox.cs",
@@ -583,7 +672,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 35,
               "Title": "frmCheckedListBox.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmCheckedListBox.cs",
               "RelativeDocumentMoniker": "frmCheckedListBox.cs",
@@ -594,7 +683,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 37,
               "Title": "frmLinkLabel.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmLinkLabel.cs",
               "RelativeDocumentMoniker": "frmLinkLabel.cs",
@@ -606,7 +695,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 38,
               "Title": "frmComboBoxExercise.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmComboBoxExercise.cs",
               "RelativeDocumentMoniker": "frmComboBoxExercise.cs",
@@ -618,7 +707,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 39,
               "Title": "frmComboBoxExercise.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmComboBoxExercise.cs",
               "RelativeDocumentMoniker": "frmComboBoxExercise.cs",
@@ -629,7 +718,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 42,
               "Title": "frmComboBox.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmComboBox.cs",
               "RelativeDocumentMoniker": "frmComboBox.cs",
@@ -641,7 +730,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 43,
               "Title": "frmComboBox.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmComboBox.cs",
               "RelativeDocumentMoniker": "frmComboBox.cs",
@@ -652,7 +741,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 44,
               "Title": "frmMaskedTextBox.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmMaskedTextBox.cs",
               "RelativeDocumentMoniker": "frmMaskedTextBox.cs",
@@ -663,7 +752,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 47,
               "Title": "frmDrawing.Designer.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDrawing.Designer.cs",
               "RelativeDocumentMoniker": "frmDrawing.Designer.cs",
@@ -675,7 +764,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 45,
               "Title": "frmDrawing.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDrawing.cs",
               "RelativeDocumentMoniker": "frmDrawing.cs",
@@ -687,7 +776,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 46,
               "Title": "frmDrawing.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmDrawing.cs",
               "RelativeDocumentMoniker": "frmDrawing.cs",
@@ -698,7 +787,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 49,
               "Title": "frmPicture.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmPicture.cs",
               "RelativeDocumentMoniker": "frmPicture.cs",
@@ -710,7 +799,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 48,
               "Title": "frmCheckRadioGroup.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmCheckRadioGroup.cs",
               "RelativeDocumentMoniker": "frmCheckRadioGroup.cs",
@@ -721,7 +810,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 51,
               "Title": "frmMessageBox.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmMessageBox.cs",
               "RelativeDocumentMoniker": "frmMessageBox.cs",
@@ -732,7 +821,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 40,
               "Title": "frmPictureExercise.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmPictureExercise.cs",
               "RelativeDocumentMoniker": "frmPictureExercise.cs",
@@ -744,7 +833,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 41,
               "Title": "frmPictureExercise.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmPictureExercise.cs",
               "RelativeDocumentMoniker": "frmPictureExercise.cs",
@@ -755,7 +844,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 50,
               "Title": "frmPicture.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmPicture.cs",
               "RelativeDocumentMoniker": "frmPicture.cs",
@@ -766,7 +855,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 30,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -777,7 +866,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 53,
               "Title": "frmMessageBox.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmMessageBox.cs",
               "RelativeDocumentMoniker": "frmMessageBox.cs",
@@ -789,7 +878,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 52,
               "Title": "frmCheckRadioGroup.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmCheckRadioGroup.cs",
               "RelativeDocumentMoniker": "frmCheckRadioGroup.cs",
@@ -801,7 +890,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 54,
               "Title": "frmCheckRadioGroup.Designer.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\frmCheckRadioGroup.Designer.cs",
               "RelativeDocumentMoniker": "frmCheckRadioGroup.Designer.cs",
@@ -813,7 +902,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 36,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\WindowsFormsControlsPractice\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -832,10 +921,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             }
           ]
         },

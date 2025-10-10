@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 992,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -37,6 +37,14 @@
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs",
@@ -44,7 +52,7 @@
               "RelativeDocumentMoniker": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
               "ToolTip": "C:\\Users\\dc\\Documents\\CSharp.NET-WindowsForms-SideProjects\\Rock-Paper-ScissorGame_WinForm_C#.net\\Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
               "RelativeToolTip": "Rock-Paper-ScissorGame_WinForm_C#.net\\Form1.cs",
-              "ViewState": "AgIAACgBAAAAAAAAAAArwDEBAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAALsAAAAAAAAAAAAAAC0BAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-21T13:25:45.274Z",
               "EditorCaption": ""
@@ -81,10 +89,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             }
           ]
         },
